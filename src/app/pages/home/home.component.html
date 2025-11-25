@@ -28,7 +28,7 @@
   </div>
   <div class="books-grid">
     <app-book-item
-      *ngFor="let book of filteredBooks$ | async"
+      *ngFor="let book of filteredBooks$"
       [book]="book"
       (toggle)="toggle(book.id)"
       (delete)="delete(book.id)"
