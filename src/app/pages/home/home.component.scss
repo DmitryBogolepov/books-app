@@ -1,0 +1,106 @@
+.home-wrapper {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  .theme-btn {
+    padding: 10px 16px;
+    background: var(--card-bg);
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid var(--text-secondary);
+    margin-bottom: 20px;
+    transition: 0.3s;
+    color: var(--text);
+    &:hover {
+      background: var(--accent);
+      color: var(--text-secondary);
+    }
+  }
+  .inputs-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .add-field {
+      display: flex;
+      gap: 10px;
+      input {
+        flex: 1;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+      }
+      button {
+        padding: 10px 18px;
+        background: #4caf50;
+        border: none;
+        color: #fff;
+        border-radius: 6px;
+        cursor: pointer;
+        transition-duration: 0.3s;
+        &:hover {
+          background: #439847;
+        }
+      }
+    }
+
+    .search-box {
+      margin: 20px 0;
+      display: flex;
+      justify-content: center;
+      position: relative;
+      .search-input {
+        width: 240px;
+        padding: 10px 14px;
+        border-radius: 10px;
+        border: 1px solid #555;
+        background: var(--bg);
+        color: var(--text);
+        transition: .2s;
+        z-index: 1;
+      }
+      label {
+        position:absolute ;
+        top: 8px;
+        right: 20px;
+        z-index: 777;
+        svg {
+          width: 20px;
+          height: 20px;
+          cursor: pointer;
+        }
+      }
+      input:focus {
+        border-color: #9b5cff;
+        box-shadow: 0 0 0 3px rgba(155, 92, 255, 0.2);
+      }
+    }
+  }
+
+  .books-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+  }
+}
+
+
+
+@media (max-width: 480px) {
+  .books-grid {
+    grid-template-columns: 1fr;
+  }
+  .book-card {
+    max-width: 100%;
+  }
+  .add-field {
+    flex-direction: column;
+
+    button {
+      width: 100%;
+    }
+  }
+  .theme-toggle {
+    width: 100%;
+  }
+}

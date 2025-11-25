@@ -1,0 +1,19 @@
+<div class="book-card">
+  <div class="book-image">
+<!--    <img [src]="book.image || 'assets/no-image.jpg'" alt="book" />-->
+  </div>
+
+  <div class="book-content">
+    <h3 class="book-title">{{ book.title }}</h3>
+
+    <div class="book-actions">
+      <button (click)="toggle.emit(book.id)" class="btn btn-toggle">
+        {{ book.isRead ? 'Прочитано' : 'Не прочитано' }}
+      </button>
+
+      <button (click)="delete.emit(book.id)" class="btn btn-delete">
+        Удалить
+      </button>
+    </div>
+  </div>
+</div>
